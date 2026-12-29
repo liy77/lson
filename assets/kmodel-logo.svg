@@ -1,28 +1,6 @@
-<svg width="520" height="140" viewBox="0 0 520 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#10181C"/>
-      <stop offset="100%" stop-color="#0B1216"/>
-    </linearGradient>
-  </defs>
-  <rect width="520" height="140" rx="18" fill="url(#ground)"/>
-  <g transform="translate(24,26)">
-    <path d="M6 8 C-4 8 -4 30 6 38 C-4 46 -4 68 6 76" stroke="#C0C8D0" stroke-width="3.2" stroke-linecap="round" fill="none"/>
-    <path d="M100 8 C110 8 110 30 100 38 C110 46 110 68 100 76" stroke="#C0C8D0" stroke-width="3.2" stroke-linecap="round" fill="none"/>
-    <!-- cube -->
-    <path d="M53 14 L74 26 L53 38 L32 26 Z" fill="#14B8A6"/>
-    <path d="M32 26 L53 38 L53 58 L32 46 Z" fill="#0E7490"/>
-    <path d="M53 38 L74 26 L74 46 L53 58 Z" fill="#E8EEF2"/>
-    <!-- node graph, symmetric -->
-    <circle cx="53" cy="14" r="3" fill="#E8EEF2"/>
-    <circle cx="32" cy="26" r="3" fill="#E8EEF2"/>
-    <circle cx="74" cy="26" r="3" fill="#E8EEF2"/>
-    <circle cx="22" cy="48" r="2.6" fill="#14B8A6"/>
-    <circle cx="84" cy="48" r="2.6" fill="#14B8A6"/>
-    <circle cx="53" cy="70" r="3" fill="#C0C8D0"/>
-    <path d="M32 26 L22 48 L53 70 L84 48 L74 26" stroke="#0E7490" stroke-width="1.5" fill="none"/>
-    <path d="M53 14 L53 38" stroke="#C0C8D0" stroke-width="1.2"/>
-  </g>
-  <text x="156" y="82" fill="#E8EEF2" font-family="ui-sans-serif, Helvetica, Arial, sans-serif" font-size="46" font-weight="650" letter-spacing="4">KMODEL</text>
-  <text x="158" y="108" fill="#14B8A6" font-family="ui-sans-serif, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3">SCHEMA AND MODELS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 402 96" width="402" height="96" role="img" aria-label="KModel">
+  <rect width="402" height="96" rx="14" fill="#12171D"/>
+  <path transform="translate(19 16) scale(4)" fill="#FFBC78" d="M0 13V3H2L4.5 7L7 3H9V13H7V6.5L4.5 10.5L2 6.5V13ZM10 1Q13.5 1 13.5 4.5V5.5Q13.5 7 15.5 7V9Q13.5 9 13.5 10.5V11.5Q13.5 15 10 15V13Q11.5 13 11.5 11.5V10.5Q11.5 8.8 13 8Q11.5 7.2 11.5 5.5V4.5Q11.5 3 10 3Z"/>
+  <path transform="translate(106 16) scale(4)" fill="#F3F6FA" d="M1 3H3V7L6.5 3H9L4.8 7.8L9.2 13H6.6L3 8.6V13H1Z"/>
+  <path fill="none" stroke="#F3F6FA" stroke-width="8" d="M160 68V32H162L176 53L190 32H192V68M224 31H229Q242 31 242 45V51Q242 65 229 65H224Q211 65 211 51V45Q211 31 224 31ZM261 32H276Q293 32 293 48Q293 64 276 64H261ZM341 32H312V64H341M312 48H338M358 28V64H385"/>
 </svg>
