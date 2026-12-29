@@ -1,37 +1,6 @@
-<svg width="520" height="140" viewBox="0 0 520 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#10181C"/>
-      <stop offset="100%" stop-color="#0B1216"/>
-    </linearGradient>
-    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#E8EEF2"/>
-      <stop offset="100%" stop-color="#C0C8D0"/>
-    </linearGradient>
-    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#14B8A6"/>
-      <stop offset="100%" stop-color="#0E7490"/>
-    </linearGradient>
-  </defs>
-  <rect width="520" height="140" rx="18" fill="url(#ground)"/>
-  <g transform="translate(28,22)">
-    <!-- brace forms -->
-    <path d="M18 8 C6 8 6 28 18 34 C6 40 6 60 18 66" stroke="#C0C8D0" stroke-width="3.2" stroke-linecap="round" fill="none"/>
-    <path d="M92 8 C104 8 104 28 92 34 C104 40 104 60 92 66" stroke="#C0C8D0" stroke-width="3.2" stroke-linecap="round" fill="none"/>
-    <!-- isometric cube (data) -->
-    <path d="M55 18 L78 30 L55 42 L32 30 Z" fill="#14B8A6"/>
-    <path d="M32 30 L55 42 L55 66 L32 54 Z" fill="#0E7490"/>
-    <path d="M55 42 L78 30 L78 54 L55 66 Z" fill="#C0C8D0"/>
-    <!-- connected nodes (models) -->
-    <circle cx="32" cy="30" r="3.2" fill="#E8EEF2"/>
-    <circle cx="78" cy="30" r="3.2" fill="#E8EEF2"/>
-    <circle cx="55" cy="66" r="3.2" fill="#E8EEF2"/>
-    <circle cx="55" cy="18" r="3.2" fill="#E8EEF2"/>
-    <path d="M32 30 L14 22" stroke="#14B8A6" stroke-width="1.6"/>
-    <path d="M78 30 L96 22" stroke="#14B8A6" stroke-width="1.6"/>
-    <circle cx="14" cy="22" r="2.4" fill="#0E7490"/>
-    <circle cx="96" cy="22" r="2.4" fill="#0E7490"/>
-  </g>
-  <text x="168" y="82" fill="#E8EEF2" font-family="ui-sans-serif, Helvetica, Arial, sans-serif" font-size="54" font-weight="650" letter-spacing="6">LSON</text>
-  <text x="170" y="108" fill="#14B8A6" font-family="ui-sans-serif, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3">TYPED CONFIG TOOLKIT</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 96" width="312" height="96" role="img" aria-label="LSON">
+  <rect width="312" height="96" rx="14" fill="#12171D"/>
+  <path transform="translate(19 16) scale(4)" fill="#5ADAC1" d="M1 3H3V11H8V13H1ZM10 1Q13.5 1 13.5 4.5V5.5Q13.5 7 15.5 7V9Q13.5 9 13.5 10.5V11.5Q13.5 15 10 15V13Q11.5 13 11.5 11.5V10.5Q11.5 8.8 13 8Q11.5 7.2 11.5 5.5V4.5Q11.5 3 10 3Z"/>
+  <path transform="translate(106 16) scale(4)" fill="#F3F6FA" d="M1 3H3V11H8V13H1Z"/>
+  <path fill="none" stroke="#F3F6FA" stroke-width="8" d="M187 36Q187 31 175 31H169Q159 31 159 39Q159 45 167 46L179 49Q188 51 188 58Q188 65 177 65H170Q158 65 158 59M219 31H224Q237 31 237 45V51Q237 65 224 65H219Q206 65 206 51V45Q206 31 219 31ZM256 68V32H258L284 64H286V28"/>
 </svg>
